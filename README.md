@@ -9,7 +9,7 @@ A calm home screen for Android TV and Google TV. No ads, no rows, no account.
 This repository holds Lull's public website and is the place to report problems and ask for features.
 
 - **Website:** the landing page (`index.html`) and the privacy policy (`privacy.html`)
-- **Problems and wishes:** [open an issue](https://github.com/rhansen78/lull-tv/issues/new/choose), and say which TV or streaming device you use
+- **Problems and wishes:** [open an issue](https://github.com/lulltv/lull/issues/new/choose), and say which TV or streaming device you use
 - **Downloads:** releases will appear here when Lull is ready for testing outside Google Play
 - **Testing:** write to contact@lulltv.app if you have an Android TV or Google TV device and want to try Lull early
 
