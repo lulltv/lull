@@ -8,6 +8,7 @@
   <meta property="og:title" content="Lull: a calm home screen for your TV">
   <meta property="og:description" content="No ads, no rows, no account. Your apps, your photos, a clock.">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://rhansen78.github.io/lull-tv/img/dock.jpg">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -32,12 +33,12 @@
       </div>
       <p class="muted small">Coming to Google Play in early 2027. Testers with an Android TV or Google TV device are welcome now.</p>
 
-      <!-- AT LAUNCH: replace the drawing inside .tv with
-           <video src="lull.mp4" poster="lull.jpg" controls muted playsinline preload="none"></video> -->
-      <div class="tv" role="img" aria-label="Drawing of Lull on a TV: a wallpaper, a clock in the corner and one row of five app cards.">
-        <div class="clock" aria-hidden="true"><b>20:14</b><span>Monday 21 December</span></div>
-        <div class="dock" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <!-- AT LAUNCH: replace the image inside .tv with
+           <video src="lull.mp4" poster="img/dock.jpg" controls muted playsinline preload="none"></video> -->
+      <div class="tv">
+        <img src="img/dock.jpg" width="1600" height="900" alt="Lull on a TV: a misty forest road as wallpaper, the time and date in the corner, and one row of app cards with their logos in a single quiet colour.">
       </div>
+      <p class="muted small">Lull on an NVIDIA Shield TV Pro, with one of its built-in wallpapers.</p>
     </div>
 
     <section>
@@ -73,13 +74,28 @@
     <section>
       <div class="wrap">
         <h2>Five quiet layouts</h2>
-        <dl class="layouts">
-          <dt>Dock</dt><dd>One floating row of apps and a clock in the corner.</dd>
-          <dt>Corner</dt><dd>Small cards tucked into a corner. The wallpaper has the screen.</dd>
-          <dt>Spotlight</dt><dd>The app you are on is lit and named in large type; the rest step back.</dd>
-          <dt>Index</dt><dd>No logos. A list of app names on a frosted panel.</dd>
-          <dt>Ambient</dt><dd>Wallpaper and a large clock. Apps appear when you press a button and fade away again.</dd>
-        </dl>
+        <div class="shots">
+          <figure>
+            <img src="img/dock.jpg" width="1600" height="900" loading="lazy" alt="The Dock layout: a row of app cards across the upper part of the screen, the time in the top right corner.">
+            <figcaption><strong>Dock</strong> One floating row of apps and a clock in the corner.</figcaption>
+          </figure>
+          <figure>
+            <img src="img/corner.jpg" width="1600" height="900" loading="lazy" alt="The Corner layout: small app cards along the bottom left, the time bottom right, a landscape painting filling the screen.">
+            <figcaption><strong>Corner</strong> Small cards tucked into a corner. The wallpaper has the screen.</figcaption>
+          </figure>
+          <figure>
+            <img src="img/spotlight.jpg" width="1600" height="900" loading="lazy" alt="The Spotlight layout: the name of the selected app in large type above its card, the other cards faded back.">
+            <figcaption><strong>Spotlight</strong> The app you are on is lit and named in large type; the rest step back.</figcaption>
+          </figure>
+          <figure>
+            <img src="img/index.jpg" width="1600" height="900" loading="lazy" alt="The Index layout: a frosted panel on the left with the time and a plain list of app names, a painting of a sea shore beside it.">
+            <figcaption><strong>Index</strong> No logos. A list of app names on a frosted panel.</figcaption>
+          </figure>
+          <figure>
+            <img src="img/ambient.jpg" width="1600" height="900" loading="lazy" alt="The Ambient layout: only a large clock and the date over a photo of a beach seen from above.">
+            <figcaption><strong>Ambient</strong> Wallpaper and a large clock. Apps appear when you press a button and fade away again.</figcaption>
+          </figure>
+        </div>
       </div>
     </section>
 
@@ -109,8 +125,9 @@
             <ul>
               <li>All five layouts</li>
               <li>Choose and order your apps</li>
-              <li>Photos from a phone, and a wallpaper of your choice</li>
+              <li>Six built-in wallpapers, photos from a phone, and a wallpaper of your choice</li>
               <li>Logo tint and card look</li>
+              <li>The app you used last shown first, if you like</li>
               <li>The Home button</li>
             </ul>
           </div>
@@ -123,6 +140,7 @@
               <li>Fonts</li>
               <li>Place and format the time and date yourself</li>
               <li>Your own image for any app</li>
+              <li>Profiles: a home screen per person, with a kids view</li>
             </ul>
           </div>
         </div>
@@ -145,8 +163,12 @@
           <p>No, and it will not. Other home screens do more. Lull does less on purpose.</p>
         </details>
         <details>
+          <summary>Is the kids view a parental control?</summary>
+          <p>No. A kids view is a home screen that shows only the apps you chose for it and asks for a code before Lull's settings or the other profiles open. It keeps other apps out of sight. It is not a lock on the TV: the TV's own search and settings still work, and age limits are set inside each app, not in Lull.</p>
+        </details>
+        <details>
           <summary>Is it heavy?</summary>
-          <p>The download is under 3 MB, and on a Shield TV Pro Lull opens in under half a second.</p>
+          <p>The download is about 5 MB, most of it the built-in wallpapers and fonts, and on a Shield TV Pro Lull opens in under half a second.</p>
         </details>
         <details>
           <summary>Who makes it?</summary>
@@ -160,7 +182,7 @@
     <div class="wrap">
       <p>Lull is made by SealedPulse, CVR 46659686, Denmark.</p>
       <p><a href="privacy.html">Privacy policy</a> · <a href="mailto:rasmus@sealedpulse.com">rasmus@sealedpulse.com</a></p>
-      <p>This site uses no cookies, no analytics and no content from other sites. Android TV, Google TV and Google Play are trademarks of Google LLC. NVIDIA and SHIELD are trademarks of NVIDIA Corporation.</p>
+      <p>This site uses no cookies, no analytics and no content from other sites. Android TV, Google TV and Google Play are trademarks of Google LLC. NVIDIA and SHIELD are trademarks of NVIDIA Corporation. App names and logos in the screenshots belong to their owners; they are the apps installed on the TV the pictures were taken on, and Lull is not affiliated with them.</p>
     </div>
   </footer>
 </body>

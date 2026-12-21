@@ -1,0 +1,35 @@
+name: Something is wrong
+description: Lull does not work as it should on your TV
+labels: [problem]
+body:
+  - type: input
+    id: device
+    attributes:
+      label: TV or streaming device
+      description: For example NVIDIA Shield TV Pro, Chromecast with Google TV, a Sony or Philips TV.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Lull version
+      description: If you know it. It is shown in the TV's settings under Apps.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected and what Lull did. Please leave out anything personal, and do not attach photos of people.
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where in Lull
+      options:
+        - Home screen
+        - Home button
+        - Wallpaper or photos from a phone
+        - Choosing apps
+        - Profiles or kids view
+        - Settings
+        - Something else
