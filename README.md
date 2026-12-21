@@ -2,7 +2,7 @@
 
 A calm home screen for Android TV and Google TV. No ads, no rows, no account.
 
-**Website: https://rhansen78.github.io/lull-tv/**
+**Website: https://lulltv.app**
 
 ![Lull's Dock layout on a TV: a misty forest road, a clock, and one row of app cards](img/dock.jpg)
 
