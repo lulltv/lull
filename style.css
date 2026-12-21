@@ -1,0 +1,120 @@
+/* Lull site. No external fonts, scripts or requests: the page practises what the app promises. */
+:root {
+  color-scheme: dark;
+  --bg: #0e1814;
+  --bg-soft: #15221c;
+  --line: #26372f;
+  --text: #efe9dc;
+  --muted: #a7b2a8;
+  --accent: #d9c7a0;
+  --serif: ui-serif, "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: radial-gradient(120% 80% at 50% 0%, #1b2d25 0%, var(--bg) 60%) no-repeat, var(--bg);
+  color: var(--text);
+  font: 400 1.0625rem/1.65 var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.wrap { max-width: 62rem; margin: 0 auto; padding: 0 1.5rem; }
+.narrow { max-width: 42rem; }
+
+a { color: var(--accent); text-underline-offset: 0.2em; }
+a:hover { color: var(--text); }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+
+h1, h2, h3 { font-family: var(--serif); font-weight: 500; line-height: 1.15; margin: 0; }
+h1 { font-size: clamp(2.4rem, 6vw, 4rem); letter-spacing: -0.01em; }
+h2 { font-size: clamp(1.6rem, 3.5vw, 2.2rem); margin-bottom: 1rem; }
+h3 { font-size: 1.2rem; margin-bottom: 0.4rem; }
+p { margin: 0 0 1rem; }
+.muted { color: var(--muted); }
+.small { font-size: 0.9rem; }
+
+/* Header */
+.top { display: flex; justify-content: space-between; align-items: baseline; padding: 1.75rem 0; }
+.mark { font-family: var(--serif); font-size: 1.5rem; color: var(--text); text-decoration: none; letter-spacing: 0.02em; }
+.top nav a { margin-left: 1.5rem; color: var(--muted); text-decoration: none; font-size: 0.95rem; }
+.top nav a:hover { color: var(--text); }
+
+/* Hero */
+.hero { padding: 3.5rem 0 4rem; text-align: center; }
+.hero .sub { font-size: clamp(1.1rem, 2.4vw, 1.4rem); color: var(--muted); margin: 1.1rem 0 2.2rem; }
+.cta { display: flex; gap: 0.9rem; justify-content: center; flex-wrap: wrap; margin-bottom: 0.9rem; }
+.button {
+  display: inline-block; padding: 0.8rem 1.4rem; border-radius: 999px;
+  background: var(--accent); color: #1a1710; text-decoration: none; font-weight: 600;
+}
+.button:hover { background: var(--text); color: #1a1710; }
+.button.quiet { background: transparent; color: var(--text); border: 1px solid var(--line); font-weight: 500; }
+.button.quiet:hover { border-color: var(--muted); background: transparent; color: var(--text); }
+
+/* The TV: a drawing of the Dock layout, replaced by the clip at launch */
+.tv {
+  position: relative; aspect-ratio: 16 / 9; max-width: 46rem; margin: 3rem auto 0;
+  border-radius: 14px; border: 1px solid #33453c; overflow: hidden;
+  background:
+    radial-gradient(60% 70% at 78% 85%, rgba(217, 199, 160, 0.20), transparent 70%),
+    radial-gradient(70% 80% at 15% 20%, rgba(83, 122, 102, 0.55), transparent 70%),
+    linear-gradient(160deg, #1d3229, #0b1411);
+  box-shadow: 0 40px 80px -30px rgba(0, 0, 0, 0.8);
+}
+.tv video, .tv img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.tv .clock { position: absolute; top: 7%; right: 5%; text-align: right; font-family: var(--serif); }
+.tv .clock b { display: block; font-weight: 400; font-size: clamp(1.4rem, 5vw, 3rem); line-height: 1; }
+.tv .clock span { color: var(--muted); font-size: clamp(0.6rem, 1.6vw, 0.95rem); }
+.tv .dock { position: absolute; left: 5%; right: 5%; top: 30%; display: flex; gap: 2%; }
+.tv .dock i {
+  flex: 1; aspect-ratio: 16 / 9; border-radius: 8px;
+  background: rgba(239, 233, 220, 0.14); border: 1px solid rgba(239, 233, 220, 0.10);
+}
+.tv .dock i:nth-child(2) { background: rgba(239, 233, 220, 0.30); transform: scale(1.08); border-color: rgba(239, 233, 220, 0.5); }
+
+/* Sections */
+section { padding: 4rem 0; border-top: 1px solid var(--line); }
+.three { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 2rem; }
+.three p, .two p { color: var(--muted); margin: 0; }
+.two { display: grid; grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); gap: 2rem; }
+
+ol.steps { list-style: none; counter-reset: step; padding: 0; margin: 2rem 0 1.5rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1.5rem; }
+ol.steps li { counter-increment: step; background: var(--bg-soft); border: 1px solid var(--line); border-radius: 14px; padding: 1.4rem; }
+ol.steps li::before { content: counter(step); display: block; font-family: var(--serif); font-size: 2rem; color: var(--accent); line-height: 1; margin-bottom: 0.6rem; }
+
+dl.layouts { margin: 1.5rem 0 0; display: grid; grid-template-columns: 8rem 1fr; gap: 0.9rem 1.5rem; }
+dl.layouts dt { font-family: var(--serif); font-size: 1.15rem; }
+dl.layouts dd { margin: 0; color: var(--muted); }
+
+.card { background: var(--bg-soft); border: 1px solid var(--line); border-radius: 14px; padding: 1.6rem; }
+.card ul { margin: 0.6rem 0 0; padding-left: 1.1rem; color: var(--muted); }
+.card li { margin-bottom: 0.3rem; }
+
+details { border-bottom: 1px solid var(--line); padding: 1rem 0; }
+summary { cursor: pointer; font-weight: 600; }
+details p { color: var(--muted); margin: 0.7rem 0 0; }
+
+footer { border-top: 1px solid var(--line); padding: 2.5rem 0 3.5rem; color: var(--muted); font-size: 0.9rem; }
+footer a { color: var(--muted); }
+
+/* Privacy policy */
+.doc { padding: 2rem 0 4rem; }
+.doc h1 { font-size: clamp(2rem, 5vw, 2.8rem); margin-bottom: 0.5rem; }
+.doc h2 { font-size: 1.4rem; margin: 2.5rem 0 0.7rem; }
+.doc ul { padding-left: 1.2rem; }
+.doc li { margin-bottom: 0.4rem; }
+.doc .short { background: var(--bg-soft); border: 1px solid var(--line); border-radius: 14px; padding: 1.4rem 1.6rem; margin: 1.8rem 0; }
+.doc .short p:last-child { margin: 0; }
+
+@media (max-width: 34rem) {
+  dl.layouts { grid-template-columns: 1fr; gap: 0.2rem; }
+  dl.layouts dd { margin-bottom: 0.9rem; }
+  .top nav a { margin-left: 1rem; }
+}
+
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
