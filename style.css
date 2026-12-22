@@ -39,9 +39,9 @@ p { margin: 0 0 1rem; }
 .small { font-size: 0.9rem; }
 
 /* Header */
-.top { display: flex; justify-content: space-between; align-items: baseline; padding: 1.75rem 0; }
+.top { display: flex; justify-content: space-between; align-items: center; padding: 1.75rem 0; }
 .mark { color: var(--text); text-decoration: none; display: inline-block; line-height: 0; }
-.mark svg { height: 1.7rem; width: auto; display: block; }
+.mark svg { height: 2.4rem; width: auto; display: block; }
 .top nav a { margin-left: 1.5rem; color: var(--muted); text-decoration: none; font-size: 0.95rem; }
 .top nav a:hover { color: var(--text); }
 
