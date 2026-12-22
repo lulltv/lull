@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Write to us in private
+    url: mailto:contact@lulltv.app
+    about: For anything you would rather not post in public, and for security problems.
+  - name: Privacy policy
+    url: https://lulltv.app/privacy.html
+    about: What Lull stores on your TV and what leaves it (nothing).
