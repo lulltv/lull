@@ -4,190 +4,43 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Lull: a calm home screen for your TV</title>
-  <meta name="description" content="Lull is a home screen for Android TV and Google TV that shows your apps and nothing else. No ads, no rows, no account.">
+  <meta name="description" content="Lull is a calm home screen for Android TV and Google TV. Coming to Google Play in early 2027.">
   <meta property="og:title" content="Lull: a calm home screen for your TV">
-  <meta property="og:description" content="No ads, no rows, no account. Your apps, your photos, a clock.">
+  <meta property="og:description" content="A calm home screen for Android TV and Google TV. Coming to Google Play in early 2027.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://lulltv.app/">
   <link rel="canonical" href="https://lulltv.app/">
-  <meta property="og:image" content="https://lulltv.app/img/dock.jpg">
+  <meta property="og:image" content="https://lulltv.app/img/lull.png">
   <link rel="icon" href="favicon.ico?v=2" sizes="48x48">
   <link rel="icon" href="favicon.svg?v=2" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
   <header class="wrap top">
     <a class="mark" href="./" aria-label="Lull"><svg viewBox="0 10 137 80" fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10,20 v51 a9,9 0 0 0 9,9"/><path d="M40,46 v20 a14,14 0 0 0 28,0 v-20"/><path d="M90,20 v51 a9,9 0 0 0 9,9"/><path d="M118,20 v51 a9,9 0 0 0 9,9"/></svg></a>
     <nav aria-label="Site">
-      <a href="#photos">Photos</a>
-      <a href="#honest">What it asks for</a>
       <a href="privacy.html">Privacy</a>
     </nav>
   </header>
 
   <main>
-    <div class="wrap hero">
+    <!-- AT LAUNCH: the full page is kept in the private app repository under site/. -->
+    <div class="wrap hero soon">
+      <img src="img/lull.png" alt="" width="1280" height="720">
       <h1>A calm home screen for your TV.</h1>
-      <p class="sub">No ads, no rows, no account.</p>
-
-      <!-- AT LAUNCH: replace the two links below with the Google Play button and the APK download. -->
+      <p class="sub">For Android TV and Google TV. Coming to Google Play in early 2027.</p>
       <div class="cta">
-        <a class="button" href="mailto:contact@lulltv.app?subject=Testing%20Lull">Help test Lull</a>
-        <a class="button quiet" href="#photos">See what it does</a>
+        <a class="button" href="mailto:contact@lulltv.app?subject=Lull">Write to us</a>
       </div>
-      <p class="muted small">Coming to Google Play in early 2027. Testers with an Android TV or Google TV device are welcome now.</p>
-
-      <!-- AT LAUNCH: replace the image inside .tv with
-           <video src="lull.mp4" poster="img/dock.jpg" controls muted playsinline preload="none"></video> -->
-      <div class="tv">
-        <img src="img/dock.jpg" width="1600" height="900" alt="Lull on a TV: a misty forest road as wallpaper, the time and date in the corner, and one row of app cards with their logos in a single quiet colour.">
-      </div>
-      <p class="muted small">Lull on an NVIDIA Shield TV Pro, with one of its built-in wallpapers.</p>
     </div>
-
-    <section>
-      <div class="wrap three">
-        <div>
-          <h3>Only your apps</h3>
-          <p>You choose which apps are on the screen and in what order. Nothing is recommended, promoted or added for you.</p>
-        </div>
-        <div>
-          <h3>Your photos, from any phone</h3>
-          <p>Scan a code on the TV and pick a photo. No app to install on the phone and no account to create.</p>
-        </div>
-        <div>
-          <h3>Nothing leaves the TV</h3>
-          <p>Lull has no tracking and never connects to the internet. There is nothing to opt out of.</p>
-        </div>
-      </div>
-    </section>
-
-    <section id="photos">
-      <div class="wrap">
-        <h2>Photos from a phone</h2>
-        <p class="muted narrow">For the people you share the TV with. Everyone can put their own pictures on it in under a minute.</p>
-        <ol class="steps">
-          <li><strong>Open the code.</strong><br><span class="muted">In Lull's settings choose Wallpaper, then Add photos from a phone. A QR code appears on the TV.</span></li>
-          <li><strong>Scan it.</strong><br><span class="muted">Point a phone camera at the code. The phone must be on the same Wi-Fi as the TV.</span></li>
-          <li><strong>Pick a photo.</strong><br><span class="muted">Type your name and choose a picture. It appears on the TV and can be used as the wallpaper.</span></li>
-        </ol>
-        <p class="muted small narrow">The photo goes straight from the phone to the TV over your home network and is saved without its location data. Each person keeps their two newest photos.</p>
-      </div>
-    </section>
-
-    <section>
-      <div class="wrap">
-        <h2>Five quiet layouts</h2>
-        <div class="shots">
-          <figure>
-            <img src="img/dock.jpg" width="1600" height="900" loading="lazy" alt="The Dock layout: a row of app cards across the upper part of the screen, the time in the top right corner.">
-            <figcaption><strong>Dock</strong> One floating row of apps and a clock in the corner.</figcaption>
-          </figure>
-          <figure>
-            <img src="img/corner.jpg" width="1600" height="900" loading="lazy" alt="The Corner layout: small app cards along the bottom left, the time bottom right, a landscape painting filling the screen.">
-            <figcaption><strong>Corner</strong> Small cards tucked into a corner. The wallpaper has the screen.</figcaption>
-          </figure>
-          <figure>
-            <img src="img/spotlight.jpg" width="1600" height="900" loading="lazy" alt="The Spotlight layout: the name of the selected app in large type above its card, the other cards faded back.">
-            <figcaption><strong>Spotlight</strong> The app you are on is lit and named in large type; the rest step back.</figcaption>
-          </figure>
-          <figure>
-            <img src="img/index.jpg" width="1600" height="900" loading="lazy" alt="The Index layout: a frosted panel on the left with the time and a plain list of app names, a painting of a sea shore beside it.">
-            <figcaption><strong>Index</strong> No logos. A list of app names on a frosted panel.</figcaption>
-          </figure>
-          <figure>
-            <img src="img/ambient.jpg" width="1600" height="900" loading="lazy" alt="The Ambient layout: only a large clock and the date over a photo of a beach seen from above.">
-            <figcaption><strong>Ambient</strong> Wallpaper and a large clock. Apps appear when you press a button and fade away again.</figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <section id="honest">
-      <div class="wrap">
-        <h2>What Lull asks for, and why</h2>
-        <div class="two">
-          <div>
-            <h3>The Home button</h3>
-            <p>Android TV always sends the Home button to its own home screen. To open Lull instead, Lull uses an accessibility service, which you switch on yourself in the TV's settings. Android passes that service the remote's button presses and the name of the app in front. Lull acts only on Home, cannot see what is on the screen, and saves or sends nothing. You can switch it off at any time and the TV's own home screen is back.</p>
-          </div>
-          <div>
-            <h3>The network permission</h3>
-            <p>It exists for one thing: the page your phone opens when you scan the code. Lull serves that page itself, on your home network, only while the code is on the screen, and every code is new. Lull never connects out to the internet.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <div class="wrap">
-        <h2>Free, with an optional Pro</h2>
-        <div class="two">
-          <div class="card">
-            <h3>Lull</h3>
-            <p class="muted">Free, and a complete home screen.</p>
-            <ul>
-              <li>All five layouts</li>
-              <li>Choose and order your apps</li>
-              <li>Six built-in wallpapers, photos from a phone, and a wallpaper of your choice</li>
-              <li>Logo tint and card look</li>
-              <li>The app you used last shown first, if you like</li>
-              <li>The Home button</li>
-            </ul>
-          </div>
-          <div class="card">
-            <h3>Lull Pro</h3>
-            <p class="muted">One purchase, no subscription. You can try each feature before buying.</p>
-            <ul>
-              <li>Change wallpaper automatically, through everyone's photos</li>
-              <li>A different layout for day, evening and night</li>
-              <li>Fonts</li>
-              <li>Place and format the time and date yourself</li>
-              <li>Your own image for any app</li>
-              <li>Profiles: a home screen per person, with a kids view</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <div class="wrap"><div class="narrow">
-        <h2>Questions</h2>
-        <details>
-          <summary>Which devices does it work on?</summary>
-          <p>Lull is built for Android TV and Google TV (Android 9 and newer) and is developed on an NVIDIA Shield TV Pro, where everything described here has been tested. Testing on Google TV devices such as the Chromecast with Google TV is under way.</p>
-        </details>
-        <details>
-          <summary>How do I get the TV's own home screen back?</summary>
-          <p>Switch off "Home button opens Lull" in Lull's settings, or switch off the Lull service under Accessibility in the TV's settings. Uninstalling Lull does the same. Nothing on the TV is changed permanently.</p>
-        </details>
-        <details>
-          <summary>Does it show recommendations or "continue watching"?</summary>
-          <p>No, and it will not. Other home screens do more. Lull does less on purpose.</p>
-        </details>
-        <details>
-          <summary>Is the kids view a parental control?</summary>
-          <p>No. A kids view is a home screen that shows only the apps you chose for it and asks for a code before Lull's settings or the other profiles open. It keeps other apps out of sight. It is not a lock on the TV: the TV's own search and settings still work, and age limits are set inside each app, not in Lull.</p>
-        </details>
-        <details>
-          <summary>Is it heavy?</summary>
-          <p>The download is about 5 MB, most of it the built-in wallpapers and fonts, and on a Shield TV Pro Lull opens in under half a second.</p>
-        </details>
-        <details>
-          <summary>Who makes it?</summary>
-          <p>One developer in Denmark, who wanted this on his own TV. Write to <a href="mailto:contact@lulltv.app">contact@lulltv.app</a>; you get an answer from the person who wrote the code.</p>
-        </details>
-      </div></div>
-    </section>
   </main>
 
   <footer>
     <div class="wrap">
       <p>Lull is made by SealedPulse, CVR 46659686, Denmark.</p>
       <p><a href="privacy.html">Privacy policy</a> · <a href="mailto:contact@lulltv.app">contact@lulltv.app</a></p>
-      <p>This site uses no cookies, no analytics and no content from other sites. Android TV, Google TV and Google Play are trademarks of Google LLC. NVIDIA and SHIELD are trademarks of NVIDIA Corporation. App names and logos in the screenshots belong to their owners; they are the apps installed on the TV the pictures were taken on, and Lull is not affiliated with them.</p>
+      <p>This site uses no cookies, no analytics and no content from other sites. Android TV, Google TV and Google Play are trademarks of Google LLC.</p>
     </div>
   </footer>
 </body>

@@ -127,3 +127,6 @@ footer a { color: var(--muted); }
 }
 
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Coming soon */
+.soon img { display: block; width: min(100%, 30rem); height: auto; margin: 0 auto 2.5rem; border-radius: 14px; }
