@@ -28,8 +28,7 @@ body:
       options:
         - Home screen
         - Home button
-        - Wallpaper or photos from a phone
-        - Choosing apps
-        - Profiles or kids view
+        - Wallpaper
+        - Apps
         - Settings
         - Something else
