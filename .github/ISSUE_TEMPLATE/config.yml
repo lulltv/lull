@@ -1,8 +1,11 @@
 blank_issues_enabled: true
 contact_links:
+  - name: A wish or an idea
+    url: https://github.com/lulltv/lull/discussions/categories/ideas
+    about: Post it, or vote for one that is already there.
   - name: Write to us in private
     url: https://lulltv.app
     about: For questions and anything you would rather not post in public. Or write straight to contact@lulltv.app.
   - name: Privacy policy
     url: https://lulltv.app/privacy.html
-    about: What Lull stores on your TV and what leaves it (nothing).
+    about: What Lull stores on your TV, and what Google Play's billing sends to Google.
