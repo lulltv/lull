@@ -39,14 +39,14 @@ p { margin: 0 0 1rem; }
 .small { font-size: 0.9rem; }
 
 /* Header */
-.top { display: flex; justify-content: space-between; align-items: center; padding: 1.75rem 0; }
+.top { display: flex; justify-content: space-between; align-items: center; padding-top: 1.75rem; padding-bottom: 1.75rem; }
 .mark { color: var(--text); text-decoration: none; display: inline-block; line-height: 0; }
 .mark svg { height: 2.4rem; width: auto; display: block; }
 .top nav a { margin-left: 1.5rem; color: var(--muted); text-decoration: none; font-size: 0.95rem; }
 .top nav a:hover { color: var(--text); }
 
 /* Hero */
-.hero { padding: 3.5rem 0 4rem; text-align: center; }
+.hero { padding-top: 3.5rem; padding-bottom: 4rem; text-align: center; }
 .hero .sub { font-size: clamp(1.1rem, 2.4vw, 1.4rem); color: var(--muted); margin: 1.1rem 0 2.2rem; }
 .cta { display: flex; gap: 0.9rem; justify-content: center; flex-wrap: wrap; margin-bottom: 0.9rem; }
 .button {
@@ -112,7 +112,7 @@ footer { border-top: 1px solid var(--line); padding: 2.5rem 0 3.5rem; color: var
 footer a { color: var(--muted); }
 
 /* Privacy policy */
-.doc { padding: 2rem 0 4rem; }
+.doc { padding-top: 2rem; padding-bottom: 4rem; }
 .doc h1 { font-size: clamp(2rem, 5vw, 2.8rem); margin-bottom: 0.5rem; }
 .doc h2 { font-size: 1.4rem; margin: 2.5rem 0 0.7rem; }
 .doc ul { padding-left: 1.2rem; }
@@ -130,3 +130,42 @@ footer a { color: var(--muted); }
 
 /* Coming soon */
 .soon img { display: block; width: min(100%, 30rem); height: auto; margin: 0 auto 2.5rem; border-radius: 14px; }
+
+/* Lists of links, and the picture at the foot of the test page */
+.doc ol { padding-left: 1.3rem; }
+ul.links { list-style: none; padding: 0; margin: 0; }
+ul.links li { border-bottom: 1px solid var(--line); padding: 0.9rem 0; }
+.doc ol.steps { padding: 0; grid-template-columns: 1fr; gap: 1rem; }
+ol.steps li p { margin: 0.9rem 0 0; }
+.look { margin: 3rem 0 0; }
+.look img { width: 100%; height: auto; display: block; border-radius: 10px; border: 1px solid #33453c; }
+.hero.soon { padding-bottom: 3rem; }
+section.wrap { padding-top: 3.5rem; padding-bottom: 3.5rem; }
+section.wrap .shots { margin-top: 0; }
+
+/* "Lull in numbers": a figure in the serif beside one sentence */
+dl.numbers { margin: 1.2rem 0 1rem; }
+dl.numbers > div { display: grid; grid-template-columns: 11rem 1fr; gap: 1.5rem; align-items: baseline; padding: 0.9rem 0; border-bottom: 1px solid var(--line); }
+dl.numbers dt { font-family: var(--serif); font-size: 2.4rem; line-height: 1; color: var(--accent); white-space: nowrap; }
+dl.numbers dt small { font-size: 1.1rem; color: var(--muted); }
+dl.numbers dd { margin: 0; color: var(--muted); }
+dl.numbers dd strong { color: var(--text); font-weight: 600; }
+@media (max-width: 34rem) {
+  dl.numbers > div { grid-template-columns: 1fr; gap: 0.3rem; }
+}
+dl.numbers dd ul { margin: 0.5rem 0; padding-left: 1.1rem; }
+dl.numbers dd code { font-size: 0.85em; }
+
+/* The permissions table on the privacy page */
+.scroll { overflow-x: auto; }
+table.perms { width: 100%; border-collapse: collapse; margin: 1.2rem 0; font-size: 0.95em; }
+table.perms th, table.perms td { text-align: left; vertical-align: top; padding: 0.8rem 1rem 0.8rem 0; border-bottom: 1px solid var(--line); }
+table.perms th { color: var(--muted); font-weight: 600; font-size: 0.85em; letter-spacing: 0.04em; }
+table.perms td:first-child { width: 26%; min-width: 9rem; }
+table.perms td .muted { font-size: 0.9em; }
+@media (max-width: 34rem) {
+  table.perms thead { display: none; }
+  table.perms tr { display: block; padding: 0.9rem 0; border-bottom: 1px solid var(--line); }
+  table.perms td, table.perms td:first-child { display: block; width: auto; padding: 0.25rem 0; border: 0; }
+  table.perms td[data-label]::before { content: attr(data-label); display: block; color: var(--muted); font-size: 0.85em; font-weight: 600; letter-spacing: 0.04em; margin-top: 0.5rem; }
+}
