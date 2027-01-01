@@ -51,8 +51,8 @@
     <h2>How light it is</h2>
     <dl class="numbers">
       <div><dt>12 <small>MB</small></dt><dd><strong>to download.</strong> Paintings and fonts included.</dd></div>
-      <div><dt>0.35 <small>s</small></dt><dd><strong>to start</strong> from nothing on an NVIDIA Shield Pro.</dd></div>
-      <div><dt>65–125 <small>MB</small></dt><dd><strong>of memory</strong> on the same device, depending on the picture showing.</dd></div>
+      <div><dt>0.36 <small>s</small></dt><dd><strong>to start</strong> from nothing on an NVIDIA Shield Pro.</dd></div>
+      <div><dt>81–106 <small>MB</small></dt><dd><strong>of memory</strong> on the same device, depending on the picture showing.</dd></div>
       <div><dt>3</dt><dd><strong>steps to set up:</strong> the Home button, your apps, a picture. Each can wait until later.</dd></div>
     </dl>
 
@@ -74,11 +74,11 @@
 
     <h2>How these were measured</h2>
     <ul>
-      <li><strong>The app:</strong> Lull 0.1.6 as installed from Google Play, 28 December 2026, for everything except the start time and the memory. Those two were measured on Lull 0.1.2 on 26 December 2026 and will be measured again on 0.1.6.</li>
+      <li><strong>The app:</strong> Lull 0.1.6 as installed from Google Play, 28 December 2026,. The start time and the memory were measured on it on 1 January 2027.</li>
       <li><strong>The device:</strong> an NVIDIA Shield TV Pro on Android 11. Other devices will give other figures; a slower stick starts slower.</li>
       <li><strong>Permissions and download size:</strong> read from Android on that device.</li>
-      <li><strong>Start time:</strong> Lull stopped, then started, ten times over, twice; the figure is the middle value (348–354 ms). It ends when Lull draws its first frame; the picture fades in after that. Android tunes an app in the background during its first day; before that, the same test gave about 0.44 s.</li>
-      <li><strong>Memory:</strong> Android's own figure for the app with the home screen showing. The lowest runs read 65–71 MB, with a photo from a phone as the picture; the highest read 110–125 MB.</li>
+      <li><strong>Start time:</strong> Lull stopped, then started, ten times over, twice; the figure is the middle value (360 and 370 ms), with a small photo from a phone as the picture. It ends when Lull draws its first frame; the picture fades in after that. With a 4K painting as the picture, two starts took 0.42 and 0.46 s. Android tunes an app in the background during its first day; before that, the same test on Lull 0.1.2 gave about 0.44 s.</li>
+      <li><strong>Memory:</strong> Android's own figure for the app with the home screen showing. Read half a minute after a start: 81–89 MB over five starts with a small photo from a phone as the picture, 101–106 MB over three starts with a 4K painting. Right after changing picture in the settings it read higher (166 MB once), and fell back at the next start.</li>
     </ul>
     <p class="muted small">These numbers are checked again when a new version changes them. Found one that does not match what you see? Write to <a href="mailto:contact@lulltv.app">contact@lulltv.app</a>.</p>
   </main>
